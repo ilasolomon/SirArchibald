@@ -1,4 +1,5 @@
 # Baked fur value clips (about 7 GB, files over GitHub's 100 MB limit).
-# cfx/sirArchibald01_fur.usd needs them. Rebuild them with tools/attach_fur_to_body.py
-# from the Gaffer[X] repo (ilasolomon/gaffer_mtlx), which reads stage.usd and crv/fur.usd.
+# cfx/sirArchibald01_fur.usd needs them. Rebuild them (about 1.5 min) with
+#     python tools/attach_fur_to_body.py
+# which reads stage.usd and assets/sirArchibald/crv/fur.usd.
 cfx/sirArchibald01_fur_clips/
