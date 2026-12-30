@@ -14,6 +14,10 @@ The project is designed for a single scene, with a focus on portability, ease of
 
 The included guideline goes over the concept and external structure of the scene without getting into the technical details and the internal structure of the components.
 
+## Animated fur
+
+The fur groom is static. To get fur that moves with the body, run `tools/attach_fur_to_body.py` once after cloning. See [tools/README.md](tools/README.md) for the steps.
+
 -------------------------------------------------------------------------------------------------------------------------------------
 
 _license: This work is licensed under Creative Commons Attribution-ShareAlike 4.0 International License._

@@ -3,3 +3,6 @@
 #     python tools/attach_fur_to_body.py
 # which reads stage.usd and assets/sirArchibald/crv/fur.usd.
 cfx/sirArchibald01_fur_clips/
+
+# Python virtual environment from tools/README.md
+.venv/
