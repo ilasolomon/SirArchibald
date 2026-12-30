@@ -1,0 +1,42 @@
+#usda 1.0
+
+over "__root"
+{
+    over "crv"
+    {
+        over "render"
+        {
+            over "mustache"
+            {
+                float3[] extent
+                normal3f[] normals
+                point3f[] points
+            }
+
+            over "fur"
+            {
+                float3[] extent
+                normal3f[] normals
+                point3f[] points
+            }
+        }
+
+        over "proxy"
+        {
+            over "fur_pxy"
+            {
+                float3[] extent
+                normal3f[] normals
+                point3f[] points
+            }
+
+            over "mustache_pxy"
+            {
+                float3[] extent
+                normal3f[] normals
+                point3f[] points
+            }
+        }
+    }
+}
+
